@@ -1,0 +1,1 @@
+"""Fami Bunny desktop pet."""
